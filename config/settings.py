@@ -25,8 +25,8 @@ SECRET_KEY = "django-insecure-h*$t-i48jvf(a4xpbt+7ncyo=!d*rz8fegwhn_0il5eg@81j^3
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-# EC2 인스턴스의 탄력 IP를 넣는다. (문자열)
-ALLOWED_HOSTS = ['13.209.254.244']
+# EC2 인스턴스의 탄력 IP를 넣는다. (문자열) - 본인 ec2 탄력적 ip 넣어야함. 강사님...^^
+ALLOWED_HOSTS = ['13.209.24.74']
 
 
 # Application definition
